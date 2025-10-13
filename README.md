@@ -79,8 +79,5 @@ Feel free to contact me :yum:
 <a href="mailto:aezanp@gmail.com"><img src="https://img.shields.io/badge/Email-aezanp%40gmail.com-orange"></a>
 <a href="https://aezan.me" target="_blank"><img src="https://img.shields.io/badge/Personal%20Site-aezan.me-red"></a>
 
-<h2 align="left">Support My Work:</h2>
-<p><a href="https://www.buymeacoffee.com/aezan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="KiranAminPanjwani" /></a></p><br><br>
-  
 <!-- <a href="https://github.com/AezanPathan/"><img src="https://komarev.com/ghpvc/?username=AezanPathan" alt="visitors" /></a>
   -->
