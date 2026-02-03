@@ -20,10 +20,33 @@ I also keep messing with code from time to time. 💻
 
   <!-- Right Column - Logos      [![photo-6219964337079044059-x-1.jpg](https://i.postimg.cc/0QmcP8nn/photo-6219964337079044059-x-1.jpg)](https://postimg.cc/gXzvKbfL)-->
  
-  [![Untitled-design-5.png](https://i.postimg.cc/k42fhtw3/Untitled-design-5.png)](https://postimg.cc/8JVR7cqt)
+ <!--  [![Untitled-design-5.png](https://i.postimg.cc/k42fhtw3/Untitled-design-5.png)](https://postimg.cc/8JVR7cqt) -->
   <div style="flex: 1 1 60%; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: flex-end;">
   </div>
 </div>
+
+<details>
+<summary>🛠️ Work / Projects</summary>
+
+<!-- work_projects starts -->
+
+* **Velvet**  
+  A C# Web graphics library built on top of WebGL.  
+
+* **Elxify**  
+  A C# MCP project for video-to-video translation using local LLMs / SLMs.  
+
+* **BlazeTorrent**  
+  A BitTorrent client built with .NET MAUI in C#.  
+
+* **Google Shopping Scraper API**  
+  A C# web scraping API that fetches product data from Google Shopping.  
+
+<!-- work_projects ends -->
+
+</details>
+
+
 <details>
 <summary>:tv: List Favorites Anime</summary>
   
