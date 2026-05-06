@@ -1,9 +1,11 @@
 # Hi there&nbsp;<img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" />, I'm Aezan Pathan!
 
+> **وَرَبَّكَ فَكَبِّرْ**  
 
-I love anime, manga, and manhwa! Always exploring new series and enjoying epic stories. 👻
+
+I sometimes watch anime and read manga, and I also explore theology and ideas deeply. 
 <br/>
-I also keep messing with code from time to time. 💻 
+I also do some coding, experimenting, and learning by breaking and rebuilding things.
 
 
 <img align='left' src="https://i.pinimg.com/originals/e1/06/ee/e106ee093d744089a5ce56fd49675047.gif" width="230" />
@@ -15,15 +17,32 @@ I also keep messing with code from time to time. 💻
 
 
 <div style="display: flex; flex-wrap: nowrap; justify-content: space-between; align-items: flex-start; gap: 20px; margin: 20px 0;">
- 
-
-
-  <!-- Right Column - Logos      [![photo-6219964337079044059-x-1.jpg](https://i.postimg.cc/0QmcP8nn/photo-6219964337079044059-x-1.jpg)](https://postimg.cc/gXzvKbfL)-->
- 
-  [![Untitled-design-5.png](https://i.postimg.cc/k42fhtw3/Untitled-design-5.png)](https://postimg.cc/8JVR7cqt)
   <div style="flex: 1 1 60%; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: flex-end;">
   </div>
 </div>
+
+<details>
+<summary>🛠️ Work / Projects</summary>
+
+<!-- work_projects starts -->
+
+* **Velvet**  
+  A C# Web graphics library built on top of WebGL.  
+
+* **Elxify**  
+  A C# MCP project for video-to-video translation using local LLMs / SLMs.  
+
+* **BlazeTorrent**  
+  A BitTorrent client built with .NET MAUI in C#.  
+
+* **Google Shopping Scraper API**  
+  A C# web scraping API that fetches product data from Google Shopping.  
+
+<!-- work_projects ends -->
+
+</details>
+
+
 <details>
 <summary>:tv: List Favorites Anime</summary>
   
@@ -48,28 +67,6 @@ I also keep messing with code from time to time. 💻
 * [Elecced](https://www.webtoons.com/en/action/eleceed/list?title_no=1571)
 * [Azadarake no Classmate ga Shinpai](https://anilist.co/manga/166117)  
 <!-- favorites_manga ends -->
-
-</details>
-<details>
-<summary>🤩: List Favorites Character</summary>
-  
-<!-- favorites_characters starts -->
-* [Ken Kaneki](https://anilist.co/character/87275)
-* [Kyouko Hori](https://anilist.co/character/66171)
-* [Nagisa Minase](https://anilist.co/character/162885)
-* [Marin Kitagawa](https://anilist.co/character/133676)
-* [Anos Voldigoad](https://anilist.co/character/152091)  
-* [Asta](https://anilist.co/character/121681)  
-* [Yoichi Isagi](https://anilist.co/character/127468)  
-* [Nasa Yuzaki](https://anilist.co/character/163875)  
-* [Polka Shinoyama](https://anilist.co/character/166278)  
-* [Tatsumi Oga](https://anilist.co/character/38489)  
-* [Senku Ishigami](https://anilist.co/character/127947)  
-* [Sung Jin-Woo](https://anilist.co/character/176739)  
-* [Kai](https://anilist.co/character/120267)  
-* [Gintoki Sakata](https://anilist.co/character/1671)  
-
-<!-- favorites_characters ends -->
 
 </details>
 
